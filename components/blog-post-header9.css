@@ -1,0 +1,58 @@
+.blog-post-header9-thq-blog-post-header3-elm {
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+ 
+.blog-post-header9-thq-max-width-elm {
+  gap: 24px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.blog-post-header9-text1 {
+  align-self: center;
+  text-align: justify;
+  backdrop-filter: blur(5px) blur(5px);
+}
+ 
+.blog-post-header9-thq-content-elm2 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.blog-post-header9-thq-author-elm {
+  gap: var(--dl-layout-space-halfunit);
+  border: 2px dashed rgba(120, 120, 120, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+.blog-post-header9-fragment1 {
+  display: contents;
+}
+ 
+.blog-post-header9-text2 {
+  display: inline-block;
+}
+ 
+.blog-post-header9-fragment2 {
+  display: contents;
+}
+ 
+.blog-post-header9-text3 {
+  display: inline-block;
+}
+ 
+.blog-post-header9root-class-name {
+  background-color: #1e1b1b;
+}
+ 
+@media(max-width: 479px) {
+  .blog-post-header9-thq-text-elm {
+    text-align: center;
+  }
+}
